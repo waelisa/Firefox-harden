@@ -20,17 +20,11 @@ cd Firefox-harden
 ```
 # Make executable
 ```bash
-chmod +x firefox-harden.sh
-
 chmod +x firefox-lite-harden.sh
 ```
 # Run one of them
 ```bash
 ./firefox-lite-harden.sh # Recommended for daily use
-```
-# OR
-```bash
-./firefox-harden.sh # For maximum privacy
 ```
 🏆 Which One Should You Choose?
 
@@ -106,8 +100,6 @@ Check backup folder exists at $HOME/firefox-\*-backup-\*
 
 Firefox-harden/
 
-├── firefox-harden.sh # Full aggressive hardening script
-
 ├── firefox-lite-harden.sh # Balanced banking-friendly script
 
 └── README.md # This file
@@ -135,7 +127,7 @@ Fix: Close all Firefox windows completely, then reopen.
 
 📜 Changelog
 
-v2.1.0 (Latest)
+v2.5.0 (Latest)
 
 ✅ Fixed infinite loop on profile creation
 
