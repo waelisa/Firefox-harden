@@ -4,8 +4,6 @@
 
 This repository contains two Bash scripts that automatically configure Firefox preferences via user.js to enhance privacy, security, and reduce telemetry.
 
-firefox-harden.sh: Aggressive hardening for maximum privacy (may break some sites).
-
 firefox-lite-harden.sh: Balanced hardening optimized for banking compatibility and daily use.
 
 Both scripts include automatic profile detection, backup systems, validation checks, and restore options.
